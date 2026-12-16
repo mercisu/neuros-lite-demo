@@ -14,7 +14,7 @@ const solutions = [
 
 export function Solutions() {
   return (
-    <section className="bg-n0 px-5 pt-32 pb-28 sm:px-8">
+    <section id="applications" className="bg-n0 px-5 pt-32 pb-28 sm:px-8">
       <div className="mx-auto flex max-w-[1204px] flex-col items-center gap-[60px]">
         <div className="flex max-w-[800px] flex-col items-center gap-4 text-center">
           <Eyebrow>Applications</Eyebrow>
@@ -41,7 +41,7 @@ export function Solutions() {
           </ul>
           {/* Figma "Mark overlay": fades the last row out and holds the button */}
           <div className="absolute inset-x-0 bottom-0 flex h-[263px] items-end justify-center bg-linear-to-b from-transparent to-n0 to-70% px-6">
-            <a href="#" className="rounded-xl border border-n400 bg-n0/10 px-7 py-[11px] font-display text-sm font-bold leading-5 text-n900 backdrop-blur-md">
+            <a href="#demo-note" className="rounded-xl border border-n400 bg-n0/10 px-7 py-[11px] font-display text-sm font-bold leading-5 text-n900 backdrop-blur-md">
               Explore more application
             </a>
           </div>

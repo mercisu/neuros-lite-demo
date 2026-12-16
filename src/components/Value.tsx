@@ -22,7 +22,7 @@ const activeCard =
 
 export function Value() {
   return (
-    <section className="bg-n0 px-5 py-[60px] sm:px-8 sm:pt-32 sm:pb-28">
+    <section id="features" className="bg-n0 px-5 py-[60px] sm:px-8 sm:pt-32 sm:pb-28">
       <div className="mx-auto flex max-w-[1204px] flex-col items-center gap-[60px]">
         <div className="flex max-w-[520px] flex-col items-center gap-8 text-center">
           <div className="flex flex-col items-center gap-4">
@@ -35,8 +35,8 @@ export function Value() {
             </p>
           </div>
           <div className="flex gap-3">
-            <a href="#" className={btnPrimary}>Get a demo</a>
-            <a href="#" className={`${btnOutline} border-pr300 leading-6`}>Research</a>
+            <a href="#trial" className={btnPrimary}>Get a demo</a>
+            <a href="#demo-note" className={`${btnOutline} border-pr300 leading-6`}>Research</a>
           </div>
         </div>
 

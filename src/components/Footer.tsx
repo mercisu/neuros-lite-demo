@@ -24,7 +24,7 @@ export function Footer() {
                 <ul className="flex flex-col gap-2 font-display font-medium leading-5 text-n800">
                   {links.map((l, i) => (
                     <li key={l}>
-                      <a href="#" className="flex w-fit items-center gap-1">
+                      <a href="#demo-note" className="flex w-fit items-center gap-1">
                         {title === "Connect" && <MaskIcon src={`/figma/social-${i + 1}.svg`} className="size-[18px] bg-n900" />}
                         {l}
                       </a>
@@ -37,13 +37,21 @@ export function Footer() {
         </div>
 
         <div className="flex flex-wrap items-center justify-center gap-6 border-t border-n300 py-5 sm:justify-between">
-          <p className="text-sm leading-[1.4] text-n700">©2023 NIMBUS · All rights reserved.</p>
+          <p className="text-sm leading-[1.4] text-n700">©2026 Neuros · All rights reserved.</p>
           <nav className="flex gap-6 font-display text-sm font-medium leading-[18px] text-n800">
-            <a href="#">Term of use</a>
-            <a href="#">Privacy policy</a>
-            <a href="#">Security</a>
+            <a href="#demo-note">Terms of use</a>
+            <a href="#demo-note">Privacy policy</a>
+            <a href="#demo-note">Security</a>
           </nav>
         </div>
+
+        <p id="demo-note" className="border-t border-n300 pt-5 text-sm leading-[1.6] text-n700">
+          Demo site, not a real product. Built from the Figma Community design{" "}
+          <a className="underline" href="https://www.figma.com/community/file/1297441219263679519">Neuros Lite</a> by Khoa (JAK),{" "}
+          <a className="underline" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Sign-up, video and footer pages are
+          not part of this demo.{" "}
+          <a className="underline" href="https://github.com/mercisu/neuros-lite-demo">Source on GitHub</a>
+        </p>
       </div>
     </footer>
   );

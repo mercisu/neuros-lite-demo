@@ -23,8 +23,8 @@ export function Partners() {
         </p>
         <ul className="grid w-full grid-cols-2 place-items-center gap-10 py-5 sm:grid-cols-4 lg:grid-cols-5">
           {logos.map((visibility, i) => (
-            <li key={i} className={visibility}>
-              <MaskIcon src={`/figma/partner-${i + 1}.svg`} className="block h-12 w-[187px] max-w-full bg-n700" />
+            <li key={i} className={`w-full ${visibility}`}>
+              <MaskIcon src={`/figma/partner-${i + 1}.svg`} className="mx-auto block h-12 w-[187px] max-w-full bg-n700" />
               <span className="sr-only">Partner logo {i + 1}</span>
             </li>
           ))}

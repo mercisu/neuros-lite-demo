@@ -16,7 +16,7 @@ const faqs = [
 
 export function Faq() {
   return (
-    <section className="bg-n0 px-5 py-[60px] sm:px-8 sm:pt-32 sm:pb-28">
+    <section id="faq" className="bg-n0 px-5 py-[60px] sm:px-8 sm:pt-32 sm:pb-28">
       <div className="mx-auto flex max-w-[1204px] flex-wrap gap-12 lg:flex-nowrap">
         <div className="flex w-full flex-col items-start gap-4 pr-10 sm:w-[476px] sm:shrink-0">
           <Eyebrow>FAQ</Eyebrow>

@@ -9,7 +9,7 @@ const benefits = [
 
 export function TrialBanner() {
   return (
-    <section className="bg-n0 py-[60px] sm:px-8 sm:py-20">
+    <section id="trial" className="bg-n0 py-[60px] sm:px-8 sm:py-20">
       <div className="relative mx-auto max-w-[1204px] overflow-hidden bg-pr600 px-[30px] pt-8 pb-[60px] sm:rounded-[32px] sm:p-[60px]">
         {/* Decorative chart layer (Figma "Mask group", exported as one transparent PNG) */}
         <Image
@@ -26,7 +26,7 @@ export function TrialBanner() {
               Experience the Future of Business Analytics with Neuros
             </h2>
             <a
-              href="#"
+              href="#demo-note"
               className="flex w-full items-center justify-center rounded-xl bg-linear-to-r from-white/25 to-white/50 px-8 py-4 font-display font-bold leading-6 text-white sm:w-auto"
             >
               <span className="px-2">Start your free trial</span>

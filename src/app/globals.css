@@ -68,6 +68,17 @@
   --font-display: var(--font-dm-sans);
 }
 
+/* Anchor links land below the sticky header (69px mobile, 123px from 1280px) */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+@media (min-width: 1280px) {
+  html {
+    scroll-padding-top: 132px;
+  }
+}
+
 body {
   background: var(--n0);
   color: var(--n1000);

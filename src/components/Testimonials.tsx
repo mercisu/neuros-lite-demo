@@ -25,7 +25,7 @@ export function Testimonials() {
   }, []);
 
   return (
-    <section className="flex flex-col items-center gap-12 bg-n0 pt-[60px] sm:pt-32 sm:pb-28">
+    <section id="case-studies" className="flex flex-col items-center gap-12 bg-n0 pt-[60px] sm:pt-32 sm:pb-28">
       <div className="flex max-w-[800px] flex-col items-center gap-4 px-5 text-center sm:px-8">
         <h2 className="font-display text-[31px] font-bold leading-[1.16] text-n1000 sm:text-[39px]">The Neuros Experience</h2>
         <p className="px-5 leading-[1.6] text-n800/80">

@@ -8,6 +8,12 @@ const dmSans = DM_Sans({ variable: "--font-dm-sans", subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "Neuros Lite – Figma to Next.js demo",
   description: "Demo: Neuros Lite Figma design (by Khoa (JAK), CC BY 4.0) converted to Next.js, Tailwind and TypeScript.",
+  metadataBase: new URL("https://neuros-lite-demo.vercel.app"),
+  openGraph: {
+    title: "Neuros Lite – Figma to Next.js demo",
+    description: "A Figma Community landing page rebuilt as a responsive Next.js site with light and dark themes.",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
