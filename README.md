@@ -2,6 +2,8 @@
 
 A portfolio demo: a public Figma Community landing page converted to a responsive Next.js site.
 
+**Live demo**: https://neuros-lite-demo.vercel.app
+
 - **Design**: [SaaS Landing Page Template – Neuros Lite](https://www.figma.com/community/file/1297441219263679519) by Khoa (JAK), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This is not a real product.
 - **Stack**: Next.js (App Router), React, TypeScript, Tailwind CSS 4
 - **Breakpoints**: built and checked against the Figma frames at 1440, 810 and 420 px
