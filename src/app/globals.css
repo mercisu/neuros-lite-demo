@@ -1,26 +1,74 @@
 @import "tailwindcss";
 
+/* Design tokens from Figma "Base color" variables (Neuros Lite by Khoa (JAK), CC BY 4.0) */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --n0: #ffffff;
+  --n100: #f5f7fa;
+  --n200: #eceef4;
+  --n300: #d2d5e2;
+  --n400: #b6bccd;
+  --n500: #9ea5bd;
+  --n600: #79829f;
+  --n700: #626981;
+  --n800: #4b5162;
+  --n900: #343844;
+  --n1000: #1c1f25;
+  --pr200: #e2ecfe;
+  --pr300: #b6d1fb;
+  --pr400: #88b2f9;
+  --pr500: #6099f7;
+  --pr600: #387ff5;
+  --pr700: #2d66c4;
+  --pr800: #224c93;
 }
+
+.dark {
+  --n0: #171c2f;
+  --n100: #1d2235;
+  --n200: #2b324a;
+  --n300: #3c4561;
+  --n400: #4f5678;
+  --n500: #7881a5;
+  --n600: #9198b7;
+  --n700: #a7adc5;
+  --n800: #bec2d3;
+  --n900: #d3d6e2;
+  --n1000: #edeef3;
+  --pr200: #152d58;
+  --pr300: #1b3d75;
+  --pr400: #224c93;
+  --pr500: #2d66c4;
+  --pr600: #2e71e5;
+  --pr700: #6099f7;
+  --pr800: #88b2f9;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-n0: var(--n0);
+  --color-n100: var(--n100);
+  --color-n200: var(--n200);
+  --color-n300: var(--n300);
+  --color-n400: var(--n400);
+  --color-n500: var(--n500);
+  --color-n600: var(--n600);
+  --color-n700: var(--n700);
+  --color-n800: var(--n800);
+  --color-n900: var(--n900);
+  --color-n1000: var(--n1000);
+  --color-pr200: var(--pr200);
+  --color-pr300: var(--pr300);
+  --color-pr400: var(--pr400);
+  --color-pr500: var(--pr500);
+  --color-pr600: var(--pr600);
+  --color-pr700: var(--pr700);
+  --color-pr800: var(--pr800);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-dm-sans);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--n0);
+  color: var(--n1000);
 }
